@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Tic-Toe Game</string>
+    <string name="heading">Welcome to Tic-Toe Game</string>
+    <string name="grid">Our Grid</string>
+    <string name="img1">img1</string>
+    <string name="img2">img2\n</string>
+    <string name="img3">img3\n</string>
+    <string name="img4">img4</string>
+    <string name="img5">img5</string>
+    <string name="img6">img6</string>
+    <string name="img7">img7\n</string>
+    <string name="img8">img8\n</string>
+    <string name="img9">img9</string>
+</resources>
